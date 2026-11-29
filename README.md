@@ -16,7 +16,7 @@ Two simulation methods that both rely on repeated random sampling, but answer di
 
 **Setup.** A project has three parallel workstreams. Each duration is drawn from a Gamma distribution (mean 10 weeks, standard deviation 2 weeks, so shape = 25 and rate = 2.5), and the workstreams are assumed independent. The project finishes when the slowest one finishes, so `T = max(X1, X2, X3)`. I simulate 10,000 projects and estimate `P(T > 10 weeks)`.
 
-![Distribution of simulated project completion times](outputs/chart1_monte_carlo.png)
+
 
 | Quantity | Value |
 |---|---|
@@ -31,13 +31,13 @@ The exact value is available here only because the workstreams are independent a
 
 The Monte Carlo error shrinks like `1/√N`, so 100x more trials buys 10x more precision.
 
-![Convergence of the Monte Carlo estimate](outputs/chart2_convergence.png)
+
 
 ## Example 2: Bootstrapping, inventory planning
 
 **Setup.** 104 weeks of synthetic weekly unit sales (negative binomial, mean 480). The sample mean is only an estimate, so I resample the 104 weeks with replacement 10,000 times, recompute the mean each time, and read the uncertainty from the resulting empirical sampling distribution.
 
-![Bootstrap distribution of the mean weekly demand](outputs/chart3_bootstrap.png)
+
 
 | Quantity | Value |
 |---|---|
@@ -86,9 +86,6 @@ To use your own data for the bootstrap, replace the synthetic line in section 3 
 └── README.md
 ```
 
-## Carousel
-
-The LinkedIn carousel that accompanies this code is in [`carousel/`](carousel/Monte_Carlo_vs_Bootstrapping_Carousel.pdf).
 
 ## Author
 
