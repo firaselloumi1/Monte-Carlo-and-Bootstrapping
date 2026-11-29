@@ -1,0 +1,14 @@
+"quantity","value"
+"MC estimate P(miss plan), 10k trials",0.8613
+"MC standard error (10k trials)",0.00345633201530177
+"Exact P(miss plan)",0.853968564857589
+"MC estimate, 1M trials",0.8538
+"95th percentile, 10k trials",14.6982315034156
+"95th percentile, exact",14.6958408050955
+"Mean project duration (weeks)",11.753018251437
+"Sample mean demand",489.615384615385
+"Bootstrap SE",13.4379675595119
+"Bootstrap 95% CI low",463.682451923077
+"Bootstrap 95% CI high",516.337019230769
+"t-interval low",462.85489512101
+"t-interval high",516.375874109759
