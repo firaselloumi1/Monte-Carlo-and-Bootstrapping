@@ -89,7 +89,7 @@ To use your own data for the bootstrap, replace the synthetic line in section 3 
 
 ## Author
 
-**Firas Elloumi**, MSc student in Economics and Data Science.
+**Firas Elloumi**, MSc student in Economics and Data Science. @unige
 
 ## License
 
